@@ -108,6 +108,18 @@ import 'dart:io';
         stdout.write("Choose your coffe: ");
         int coffeeChoice = int.parse(stdin.readLineSync()!);
 
+        if(coffeeChoice == 1){
+          print("HERE'S YOUR ESPRESSO! THANK YOU");
+        }else if(coffeeChoice == 2){
+          print("HERE YOUR LATTE! THANK YOU");
+        }else if(coffeeChoice == 3){
+          print("HERE'S YOUR Capuccino! THANK YOU");
+        }else if(coffeeChoice == 4){
+          print("HERE'S YOUR AMERIKANO! THANK YOU");
+        }else{
+          print("Invalid choice: please choose again;");
+        }
+
         break;
       }else{
         print("Login Failed! Email or password does not match");
